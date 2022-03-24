@@ -64,7 +64,7 @@ PATH /api/projects/101
 ```
 
 ```
-PATH /api/projects/101
+PATCH /api/projects/101
 
 {
 "del-image": [..]
@@ -75,7 +75,15 @@ PATH /api/projects/101
 DELETE /api/projects/101
 ```
 
+```
+POST /icon
+Content-type: application/octet-stream
+...
+...
 
+201 CREATED
+Location: /icon/0x32333232
+```
 
 
 
